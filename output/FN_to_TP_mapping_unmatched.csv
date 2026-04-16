@@ -1,0 +1,10 @@
+FN_Pattern,FN_Gen_Key,FN_Pixel_Count,Reason
+W-N-N-N-N-N-N-N-N-W,N8_N_PRE:3adjN_allW_POST:4adjN_allW,24,no_match_in_TP
+W-W-N-N-N-N-N-N-N-W,N6_N_PRE:2adjN_allW_POST:4adjN_allW,18,no_match_in_TP
+W-N-W-N-N-W-W-W-W-W,Q4_N_PRE:NWN_allW_POST:allW,14,no_match_in_TP
+W-W-N-N-N-N-N-N-W-W,J6_N_PRE:2adjN_allW_POST:3adjN_allW,12,no_match_in_TP
+N-N-N-N-N-N-N-W-W-W,N5_N_PRE:4adjN_allW_POST:2adjN_allW,10,no_match_in_TP
+W-W-W-W-N-N-W-N-W-W,Q5_N_PRE:allW_POST:NWN_allW,2,no_match_in_TP
+W-N-W-N-N-N-W-N-W-W,Q6_N_PRE:NWN_allW_POST:NWN_allW,1,no_match_in_TP
+W-N-N-N-N-N-N-W-W-W,J5_N_PRE:3adjN_allW_POST:2adjN_allW,1,no_match_in_TP
+W-N-N-N-N-N-W-W-W-W,J3_N_PRE:3adjN_allW_POST:1adjN_allW,1,no_match_in_TP

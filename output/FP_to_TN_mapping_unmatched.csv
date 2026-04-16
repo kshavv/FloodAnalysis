@@ -1,0 +1,7 @@
+FP_Pattern,FP_Gen_Key,FP_Pixel_Count,Reason
+N-N-W-N-W-N-N-N-N-N,R1_W_PRE:NWN_allN_POST:allN,425,no_match_in_TN
+N-N-N-N-W-N-W-N-N-N,R2_W_PRE:allN_POST:NWN_allN,114,no_match_in_TN
+N-N-N-N-W-W-N-W-N-N,Q2_W_PRE:allN_POST:WNW_allN,74,no_match_in_TN
+N-W-N-W-W-N-N-N-N-N,Q1_W_PRE:WNW_allN_POST:allN,50,no_match_in_TN
+N-N-W-N-W-N-W-N-N-N,R3_W_PRE:NWN_allN_POST:NWN_allN,22,no_match_in_TN
+N-W-N-W-W-W-N-W-N-N,Q3_W_PRE:WNW_allN_POST:WNW_allN,13,no_match_in_TN
